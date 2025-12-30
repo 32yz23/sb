@@ -1,7 +1,39 @@
 # 设备管理系统 - 设计模式演示
 
+[![Java](https://img.shields.io/badge/Java-8%2B-orange.svg)](https://www.oracle.com/java/)
+[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![GitHub](https://img.shields.io/badge/GitHub-32yz23%2Fsb-green.svg)](https://github.com/32yz23/sb)
+
+> 🚀 一个完整展示5种经典设计模式的Java桌面应用程序
+
+## 📥 克隆项目
+
+```bash
+git clone https://github.com/32yz23/sb.git
+```
+
 ## 项目简介
 这是一个基于Java Swing的桌面设备管理系统，完整展示了5种经典设计模式的应用。
+
+## 快速开始
+
+### 克隆项目
+```bash
+git clone https://github.com/32yz23/sb.git
+cd sb
+```
+
+### 编译运行
+```bash
+# Windows系统
+compile.bat    # 编译
+run.bat        # 运行
+
+# 或者手动编译运行
+cd src
+javac -encoding UTF-8 com/device/*.java com/device/*/*.java
+java com.device.Main
+```
 
 ## 运行效果
 
