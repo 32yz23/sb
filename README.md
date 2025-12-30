@@ -3,6 +3,23 @@
 ## 项目简介
 这是一个基于Java Swing的桌面设备管理系统，完整展示了5种经典设计模式的应用。
 
+## 运行效果
+
+### 主界面
+![主界面](screenshots/main-interface.png)
+
+### 添加设备（工厂模式）
+![添加设备](screenshots/add-device.png)
+
+### 装饰设备（装饰模式）
+![装饰设备](screenshots/decorate-device.png)
+
+### 搜索功能（策略模式）
+![搜索功能](screenshots/search-function.png)
+
+### 日志监控（观察者模式）
+![日志监控](screenshots/log-panel.png)
+
 ## 设计模式应用
 
 ### 1. 工厂模式 (Factory Pattern)
