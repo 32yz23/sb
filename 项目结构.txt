@@ -1,0 +1,88 @@
+设备管理系统 - 项目结构
+═══════════════════════════════════════════════════════
+
+device-management-system/
+│
+├── 📄 README.md                    # 项目说明文档
+├── 📄 设计模式说明.md              # 设计模式详细说明
+├── 📄 快速开始.txt                 # 快速启动指南
+├── 📄 项目结构.txt                 # 本文件
+│
+├── 🔧 compile.bat                  # 编译脚本
+├── 🚀 run.bat                      # 运行脚本
+│
+└── 📁 src/
+    └── 📁 com/
+        └── 📁 device/
+            │
+            ├── 📄 Main.java                    # 程序入口
+            │
+            ├── 📁 model/                       # 数据模型层
+            │   ├── Device.java                 # 设备基类（抽象类）
+            │   ├── Computer.java               # 计算机类
+            │   ├── Server.java                 # 服务器类
+            │   └── Printer.java                # 打印机类
+            │
+            ├── 📁 factory/                     # 🏭 工厂模式
+            │   ├── DeviceFactory.java          # 工厂接口
+            │   ├── ComputerFactory.java        # 计算机工厂
+            │   ├── ServerFactory.java          # 服务器工厂
+            │   └── PrinterFactory.java         # 打印机工厂
+            │
+            ├── 📁 singleton/                   # 🔒 单例模式
+            │   └── DeviceManager.java          # 设备管理器（单例）
+            │
+            ├── 📁 decorator/                   # 🎨 装饰模式
+            │   ├── DeviceDecorator.java        # 装饰器基类
+            │   ├── WarrantyDecorator.java      # 保修装饰器
+            │   └── InsuranceDecorator.java     # 保险装饰器
+            │
+            ├── 📁 strategy/                    # 🎯 策略模式
+            │   ├── SearchStrategy.java         # 搜索策略接口
+            │   ├── SearchByName.java           # 按名称搜索策略
+            │   ├── SearchByType.java           # 按类型搜索策略
+            │   └── SearchById.java             # 按ID搜索策略
+            │
+            ├── 📁 observer/                    # 👁️ 观察者模式
+            │   ├── DeviceObserver.java         # 观察者接口
+            │   └── LogObserver.java            # 日志观察者
+            │
+            └── 📁 ui/                          # 用户界面层
+                └── MainFrame.java              # 主窗口界面
+
+
+═══════════════════════════════════════════════════════
+设计模式应用统计
+═══════════════════════════════════════════════════════
+
+✓ 工厂模式 (Factory Pattern)
+  - 4个类：1个接口 + 3个工厂实现
+  - 用途：创建不同类型的设备对象
+
+✓ 单例模式 (Singleton Pattern)
+  - 1个类：DeviceManager
+  - 用途：全局唯一的设备管理器
+
+✓ 装饰模式 (Decorator Pattern)
+  - 3个类：1个基类 + 2个装饰器
+  - 用途：动态添加保修和保险功能
+
+✓ 策略模式 (Strategy Pattern)
+  - 4个类：1个接口 + 3个策略实现
+  - 用途：可切换的搜索算法
+
+✓ 观察者模式 (Observer Pattern)
+  - 2个类：1个接口 + 1个观察者实现
+  - 用途：实时日志记录和事件通知
+
+═══════════════════════════════════════════════════════
+代码统计
+═══════════════════════════════════════════════════════
+
+总文件数：21个Java源文件
+总代码行数：约1500行
+设计模式类：18个
+界面类：1个
+模型类：4个
+
+═══════════════════════════════════════════════════════
